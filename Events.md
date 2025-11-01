@@ -1,6 +1,7 @@
 # Event Anatomy
 
 HEAD
+> - `ID` : `"id_string_set_by_code"`
 > - `Allowed_Region` : [ `"forest"` , `"river"` , `"hill"` , `...` ]
 > - `Allowed_Daytime` : [ `"day"` , `"newmoon"` , `"halfmoon_g"` , `"halfmoon_l"` , `"fullmoon"` ]
 > - `Allowed_Temp` : [ `-2` , `-1` , `0` , `1` , `2` ]
@@ -20,31 +21,59 @@ BODY
 >   - `Attribute` : [ `"Strenght"` , `"Wisdom"` , `"Dexterity"` ]
 >   - `Target` : `2`
 >   - `Passed`
+>     - `Add_Tags` : [ `...` ]
+>     - `Remove_Tags` : [ `...` ]
 >     - `Desc` : `"Description"`
->     - `Loot` : ***TODO***
+>     - `Loot`
+>       - `Naturals` : 0
+>       - `Hunt` : 0
+>       - `Wood` : 0
 >     - `Afflictions`
 >       - `Wound` : 0
 >       - `Hunger` : 0
 >       - `Hypothermia` : 0
 >       - `Exhaustion` : 0
 >   - `Failed`
+>     - `Add_Tags` : [ `...` ]
+>     - `Remove_Tags` : [ `...` ]
 >     - `Desc` : `"Description"`
->     - `Loot` : ***TODO***
+>     - `Loot`
+>       - `Naturals` : 0
+>       - `Hunt` : 0
+>       - `Wood` : 0
+>     - `Afflictions`
+>       - `Wound` : 0
+>       - `Hunger` : 0
+>       - `Hypothermia` : 0
+>       - `Exhaustion` : 0
+>   - `Finally`
+>     - `Add_Tags` : [ `...` ]
+>     - `Remove_Tags` : [ `...` ]
+>     - `Desc` : `"Description"`
+>     - `Loot`
+>       - `Naturals` : 0
+>       - `Hunt` : 0
+>       - `Wood` : 0
 >     - `Afflictions`
 >       - `Wound` : 0
 >       - `Hunger` : 0
 >       - `Hypothermia` : 0
 >       - `Exhaustion` : 0
 > - `Finally`
+>   - `Add_Tags` : [ `...` ]
+>   - `Remove_Tags` : [ `...` ]
 >   - `Desc` : `"Description"`
->   - `Loot` : ***TODO***
+>   - `Loot`
+>     - `Naturals` : 0
+>     - `Hunt` : 0
+>     - `Wood` : 0
 >   - `Afflictions`
 >     - `Wound` : 0
 >     - `Hunger` : 0
 >     - `Hypothermia` : 0
 >     - `Exhaustion` : 0
 
-
+- `Afflictions` können negativ sein für Heilung
 
 
 
