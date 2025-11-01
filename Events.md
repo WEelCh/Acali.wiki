@@ -18,8 +18,9 @@ BODY
 > - `Desc` : `"Description"`
 > - `Challenges` ___Multipliable___
 >   - `Keyword` : `None` | `"Weapon"` | `...`
->   - `Attribute` : [ `"Strenght"` , `"Wisdom"` , `"Dexterity"` ]
+>   - `Attribute` : `"Strenght"` | `"Wisdom"` | `"Dexterity"`
 >   - `Target` : `2`
+>   - `Scope` : `"One"` | `"All"` | `"Group"`
 >   - `Passed`
 >     - `Add_Tags` : [ `...` ]
 >     - `Remove_Tags` : [ `...` ]
