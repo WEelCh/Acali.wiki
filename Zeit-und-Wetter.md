@@ -8,7 +8,7 @@
 # Wetter
 <img width="1063" height="262" alt="image" src="https://github.com/user-attachments/assets/e50a5f50-2383-4779-b840-95c5d0d0112e" />
 
-- Schnee und Schneesturm sind bedingt von "Kalt"
+- Schnee und Schneesturm sind bedingt von `Kalt`
 
 #### Temperatur
 <img width="527" height="129" alt="image" src="https://github.com/user-attachments/assets/32391cf7-b2f7-4a64-83e7-5646c3ef03e8" />
