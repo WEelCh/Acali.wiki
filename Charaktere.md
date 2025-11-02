@@ -1,4 +1,4 @@
-Folgendes sind die seperaten Kartentypen
+Folgendes sind die separaten Kartentypen
 
 # Berufe <img width="51" height="51" alt="image" src="https://github.com/user-attachments/assets/808670ae-566a-42c8-b8e3-c59608eb6340" />
 - Attribut-Fokus
