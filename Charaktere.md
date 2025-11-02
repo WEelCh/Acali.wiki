@@ -16,6 +16,13 @@ Folgendes sind die seperaten Kartentypen
 # Attribute
 <img width="300" height="174" alt="image" src="https://github.com/user-attachments/assets/74ee7f08-5c2b-4802-9020-8948cafabc40" />
 
+- Stärke wird reduziert durch Wunden
+- Weisheit wird reduziert durch Hunger
+- Geschick wird reduziert durch Unterkühlung
+
 # Verfassung
 <img width="222" height="197" alt="image" src="https://github.com/user-attachments/assets/c8210f59-78c1-43b2-aa2c-2588dfd0f1b1" />
 
+- Wunden, Unterkühlung, Hunger erzeugen Erschöpfung in jeder Auswertung
+- maximal 2 oder 3 Wunden, Unterkühlung, Hunger
+- maximal 9 oder 12 Erschöpfung
