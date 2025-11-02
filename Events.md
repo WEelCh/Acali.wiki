@@ -26,7 +26,7 @@ BODY
 >     - `Add_Tags` : [ `...` ]
 >     - `Remove_Tags` : [ `...` ]
 >     - `Desc` : `"Description"`
->     - `Loot`
+>     - `Loot` [siehe Items](https://github.com/WEelCh/Acali/wiki/Items)
 >       - `Naturals` : 0
 >       - `Hunt` : 0
 >       - `Wood` : 0
@@ -39,7 +39,7 @@ BODY
 >     - `Add_Tags` : [ `...` ]
 >     - `Remove_Tags` : [ `...` ]
 >     - `Desc` : `"Description"`
->     - `Loot`
+>     - `Loot` [siehe Items](https://github.com/WEelCh/Acali/wiki/Items)
 >       - `Naturals` : 0
 >       - `Hunt` : 0
 >       - `Wood` : 0
@@ -52,7 +52,7 @@ BODY
 >     - `Add_Tags` : [ `...` ]
 >     - `Remove_Tags` : [ `...` ]
 >     - `Desc` : `"Description"`
->     - `Loot`
+>     - `Loot` [siehe Items](https://github.com/WEelCh/Acali/wiki/Items)
 >       - `Naturals` : 0
 >       - `Hunt` : 0
 >       - `Wood` : 0
@@ -65,7 +65,7 @@ BODY
 >   - `Add_Tags` : [ `...` ]
 >   - `Remove_Tags` : [ `...` ]
 >   - `Desc` : `"Description"`
->   - `Loot`
+>   - `Loot` [siehe Items](https://github.com/WEelCh/Acali/wiki/Items)
 >     - `Naturals` : 0
 >     - `Hunt` : 0
 >     - `Wood` : 0
