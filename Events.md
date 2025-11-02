@@ -7,8 +7,8 @@ HEAD
 > - `Allowed_Daytime` : [ `"day"` , `"newmoon"` , `"halfmoon_g"` , `"halfmoon_l"` , `"fullmoon"` ]
 > - `Allowed_Temp` : [ `-2` , `-1` , `0` , `1` , `2` ]
 > - `Allowed_Weather` : [ `"clear"` , `"cloudy"` , `...` ]
-> - `Activating_Tags` : [ `...` ]
-> - `Deactivating_Tags` : [ `...` ]
+> - `Activating_Tags` : `None` | [ `...` ]
+> - `Deactivating_Tags` : `None` | [ `...` ]
 > - `CW` : `false`
 > - `Harsh` : `false`
 
