@@ -2,6 +2,7 @@
 
 HEAD
 > - `ID` : `"id_string_set_by_code"`
+> - `Rarity` : `1`
 > - `Allowed_Region` : [ `"forest"` , `"river"` , `"hill"` , `...` ]
 > - `Allowed_Daytime` : [ `"day"` , `"newmoon"` , `"halfmoon_g"` , `"halfmoon_l"` , `"fullmoon"` ]
 > - `Allowed_Temp` : [ `-2` , `-1` , `0` , `1` , `2` ]
