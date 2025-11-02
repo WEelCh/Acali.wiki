@@ -19,6 +19,7 @@ Folgendes sind die separaten Kartentypen
 - Stärke wird reduziert durch Wunden
 - Weisheit wird reduziert durch Hunger
 - Geschick wird reduziert durch Unterkühlung
+- Alles wird reduziert durch Erschöpfung
 
 # Verfassung
 <img width="222" height="197" alt="image" src="https://github.com/user-attachments/assets/c8210f59-78c1-43b2-aa2c-2588dfd0f1b1" />
