@@ -3,7 +3,8 @@
 HEAD
 > - `ID` : `"id_string_set_by_code"`
 > - `Rarity` : `1`
-> - `Allowed_Region` : [ `"forest"` , `"river"` , `"hill"` , `...` ]
+> - `Allowed_Action` : [ `"harvest"` , `"hunt"` , `"wood"` , `...` ]
+> - `Allowed_Region` : [ `"forest"` , `"forest"` , `"river"` , `"hill"` , `...` , `"customRegion167234"` ]
 > - `Allowed_Daytime` : [ `"day"` , `"newmoon"` , `"halfmoon_g"` , `"halfmoon_l"` , `"fullmoon"` ]
 > - `Allowed_Temp` : [ `-2` , `-1` , `0` , `1` , `2` ]
 > - `Allowed_Weather` : [ `"clear"` , `"cloudy"` , `...` ]
